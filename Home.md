@@ -5,6 +5,7 @@ By: Spencer Givan, Ashley Bergman, and Jordan Mckinney
 During this lab our main goal was to learn the basics of using microcontrollers. We used Arduino as our microcontroller because it is very popular and has excellent documentation.
 
 # Materials
+Breadboard, Arduino, laptop, wires, potentiometers, resistors, LEDs, button/switch
 
 # Assembly Procedure
 1. 
