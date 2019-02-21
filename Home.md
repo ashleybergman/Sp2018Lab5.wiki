@@ -7,6 +7,20 @@ During this lab our main goal was to learn the basics of using microcontrollers.
 # Materials
 
 # Assembly Procedure
+1. 
+![img_3457](https://user-images.githubusercontent.com/46691767/53179397-9c5fe000-35c1-11e9-89ae-d429904bc0f5.jpg)
+
+2.
+![img_3459](https://user-images.githubusercontent.com/46691767/53179449-b39ecd80-35c1-11e9-91e3-377ff6467443.jpg)
+
+3.
+![img_3463](https://user-images.githubusercontent.com/46691767/53179469-bc8f9f00-35c1-11e9-8e4c-754eb4e75d89.jpg)
+
+4.
+![img_3467](https://user-images.githubusercontent.com/46691767/53179510-d16c3280-35c1-11e9-8dde-37fb85bd9b1d.jpg)
+
+5.
+![img_3468](https://user-images.githubusercontent.com/46691767/53179549-e2b53f00-35c1-11e9-9b79-9a8a8bbb55e0.jpg)
 
 # Test Equipment
 
