@@ -26,7 +26,7 @@ Our main tasks are as follows,
 
 ![img_3463](https://user-images.githubusercontent.com/46691767/53179469-bc8f9f00-35c1-11e9-8e4c-754eb4e75d89.jpg)
 
-4. The follwoing image is where we modified DigitalReadSerial to control an LED.
+4. The following image is where we modified DigitalReadSerial to control an LED.
 
 ![img_3467](https://user-images.githubusercontent.com/46691767/53179510-d16c3280-35c1-11e9-8dde-37fb85bd9b1d.jpg)
 
@@ -40,7 +40,7 @@ The only test equipment we used was the arduino coding program and the circuits 
 
 # Test Procedure
 1. Blink 
-This program on Arduino uses the setup function and the loop function. The setup function runs once you press reset or power the board. The loop function runs over and over again forever. 
+* This program on Arduino uses the setup function and the loop function. The setup function runs once you press reset or power the board. The loop function runs over and over again forever. 
 
 ![blink](https://user-images.githubusercontent.com/46691767/53178441-dc25c800-35bf-11e9-9706-b5d3f7951cf8.jpg)
 
@@ -49,17 +49,22 @@ This program on Arduino uses the setup function and the loop function. The setup
 * We then modified the program to display volts on the serial output instead of A/D counts by multiplying by 5.00 and dividing by 1023.00. 
 * We changed the program to read A1 instead of A0 by moving the potentiometer. Then we changed the program to read A1 and A0 by creating a new sensorValue and used analogRead.
 * This program on Arduino uses the setup routine, the loop routine, and the float routine. 
+
 ![potentiometers](https://user-images.githubusercontent.com/46691767/53178449-e1831280-35bf-11e9-91eb-26c548c15c0f.jpg)
 
 3. Digital Read Serial 
+* The pushbutton was attached to digital pin 2 and had to be given a name in Arduino.
+* This program in Arduino uses the setup routine and the loop routine. 
 
 ![push button](https://user-images.githubusercontent.com/46691767/53178421-d29c6000-35bf-11e9-8537-639eb2a368e7.jpg)
 
 4. Digital Read Serial with an LED 
+* The code was modified to control an LED. We used an if, else statement so when the button was pressed the LED turned on but was off when not being pressed. 
 
 ![led button](https://user-images.githubusercontent.com/46691767/53178465-e6e05d00-35bf-11e9-9e5d-1557c575e65f.jpg)
 
 5. Analog In Out Serial 
+* This program on Arduino incorporated a potentiometer with an LED, so as the values changed the light got gradually brighter or dimmer. 
 
 ![potentiometer and led](https://user-images.githubusercontent.com/46691767/53178480-ecd63e00-35bf-11e9-806b-f5a2b88c52c2.jpg)
 
