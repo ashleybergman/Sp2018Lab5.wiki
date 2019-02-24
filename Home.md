@@ -1,5 +1,5 @@
 # Lab 5: Microcontrollers
-By: Spencer Givan, Ashley Bergman, and Jordan Mckinney
+# By: Spencer Givan, Ashley Bergman, and Jordan Mckinney
 
 # Summary
 During this lab our main goal was to learn the basics of using microcontrollers. We used Arduino as our microcontroller because it is very popular and has excellent documentation. The main objective was really just to explore the basic uses and functions of Arduino.
@@ -27,7 +27,8 @@ Our main tasks are as follows,
 4.
 ![img_3467](https://user-images.githubusercontent.com/46691767/53179510-d16c3280-35c1-11e9-8dde-37fb85bd9b1d.jpg)
 
-5.
+5. The follwoing image is where we modified DigitalReadSerial to control an LED. 
+
 ![img_3468](https://user-images.githubusercontent.com/46691767/53179549-e2b53f00-35c1-11e9-9b79-9a8a8bbb55e0.jpg)
 
 # Test Equipment
@@ -55,5 +56,6 @@ Our main tasks are as follows,
 
 # Results
 
+The results that we obtained were actually exactly what we desired. The LED would blink on/off when the arduino code told it to for step one. For the analog read serial our values stayed in between zero to five volts (from the serial output), and for the digital read serial, our two values added up to five volts.
 
 # Discussion
