@@ -40,11 +40,15 @@ The only test equipment we used was the arduino coding program and the circuits 
 
 # Test Procedure
 1. Blink 
+This program on Arduino uses the setup function and the loop function. The setup function runs once you press reset or power the board. The loop function runs over and over again forever. 
 
 ![blink](https://user-images.githubusercontent.com/46691767/53178441-dc25c800-35bf-11e9-9706-b5d3f7951cf8.jpg)
 
 2. Analog Read Serial 
-
+* This reads an analog input on pin 0, and then prints the result to the serial monitor. The center pin of a potentiometer is attached to pin A0 and the outside pins are attached to 5V and ground. 
+* We then modified the program to display volts on the serial output instead of A/D counts by multiplying by 5.00 and dividing by 1023.00. 
+* We changed the program to read A1 instead of A0 by moving the potentiometer. Then we changed the program to read A1 and A0 by creating a new sensorValue and used analogRead.
+* This program on Arduino uses the setup routine, the loop routine, and the float routine. 
 ![potentiometers](https://user-images.githubusercontent.com/46691767/53178449-e1831280-35bf-11e9-91eb-26c548c15c0f.jpg)
 
 3. Digital Read Serial 
