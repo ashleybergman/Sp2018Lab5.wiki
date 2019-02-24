@@ -62,3 +62,4 @@ Our main tasks are as follows,
 The results that we obtained were actually exactly what we desired. The LED would blink on/off when the arduino code told it to for step one. For the analog read serial our values stayed in between zero to five volts (from the serial output), and for the digital read serial, our two values added up to five volts. We were pleased with how smoothly this lab has gone.
 
 # Discussion
+So, now that we have seen the basic circuitry for each procedure, we can now explore the coding portion of each Arduino unit. For the blink set up, the code runs through a loop.
