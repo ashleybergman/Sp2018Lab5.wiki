@@ -2,12 +2,18 @@
 By: Spencer Givan, Ashley Bergman, and Jordan Mckinney
 
 # Summary
-During this lab our main goal was to learn the basics of using microcontrollers. We used Arduino as our microcontroller because it is very popular and has excellent documentation.
+During this lab our main goal was to learn the basics of using microcontrollers. We used Arduino as our microcontroller because it is very popular and has excellent documentation. The main objective was really just to explore the basic uses and functions of Arduino.
 
 # Materials
-Breadboard, Arduino, laptop, wires, potentiometers, resistors, LEDs, button/switch
+Breadboard, Arduino, laptop, connection wires, potentiometers, resistors, LEDs, button/switch
 
 # Assembly Procedure
+
+Our main tasks are as follows,
+ - Design a circuit such that the voltage output is proportional to the light intensity. 
+ - Read the output using the Arduino.
+ - Detect difference in lighting intensity using Arduino.
+
 1. 
 ![img_3457](https://user-images.githubusercontent.com/46691767/53179397-9c5fe000-35c1-11e9-89ae-d429904bc0f5.jpg)
 
@@ -47,5 +53,6 @@ Breadboard, Arduino, laptop, wires, potentiometers, resistors, LEDs, button/swit
 ![potentiometer and led](https://user-images.githubusercontent.com/46691767/53178480-ecd63e00-35bf-11e9-806b-f5a2b88c52c2.jpg)
 
 # Results
+
 
 # Discussion
