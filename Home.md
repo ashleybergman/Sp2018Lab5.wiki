@@ -14,7 +14,8 @@ Our main tasks are as follows,
  - Read the output using the Arduino.
  - Detect difference in lighting intensity using Arduino.
 
-1. 
+1. The image below is from where we ran the program "Blink" from the basics tab, and downloaded it to the Arduino.
+
 ![img_3457](https://user-images.githubusercontent.com/46691767/53179397-9c5fe000-35c1-11e9-89ae-d429904bc0f5.jpg)
 
 2.
