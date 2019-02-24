@@ -18,16 +18,19 @@ Our main tasks are as follows,
 
 ![img_3457](https://user-images.githubusercontent.com/46691767/53179397-9c5fe000-35c1-11e9-89ae-d429904bc0f5.jpg)
 
-2.
+2. Then we set up the appropriate circuit for AnalogReadSerial and ran the program on the Arduino. 
+
 ![img_3459](https://user-images.githubusercontent.com/46691767/53179449-b39ecd80-35c1-11e9-91e3-377ff6467443.jpg)
 
-3.
+3. The image below is when we set up the switch circuit, and ran the basic program DigitalReadSerial. 
+
 ![img_3463](https://user-images.githubusercontent.com/46691767/53179469-bc8f9f00-35c1-11e9-8e4c-754eb4e75d89.jpg)
 
-4.
+4. The follwoing image is where we modified DigitalReadSerial to control an LED.
+
 ![img_3467](https://user-images.githubusercontent.com/46691767/53179510-d16c3280-35c1-11e9-8dde-37fb85bd9b1d.jpg)
 
-5. The follwoing image is where we modified DigitalReadSerial to control an LED. 
+5. The follwoing image is where we set up AnalogInOutSerial and ran it.
 
 ![img_3468](https://user-images.githubusercontent.com/46691767/53179549-e2b53f00-35c1-11e9-9b79-9a8a8bbb55e0.jpg)
 
