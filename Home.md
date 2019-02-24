@@ -36,6 +36,8 @@ Our main tasks are as follows,
 
 # Test Equipment
 
+The only test equipment we used was the arduino coding program and the circuits themselves to see if they were running properly.
+
 # Test Procedure
 1. Blink 
 
